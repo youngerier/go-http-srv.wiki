@@ -4,6 +4,7 @@
 `minikube addons enable metrics-server`
 *配置本地代理*
 
+```
 simpleapp git:(master) minikube addons list
 |-----------------------------|----------|--------------|
 |         ADDON NAME          | PROFILE  |    STATUS    |
@@ -37,3 +38,4 @@ simpleapp git:(master) minikube addons list
 | storage-provisioner-gluster | minikube | disabled     |
 | volumesnapshots             | minikube | disabled     |
 |-----------------------------|----------|--------------|
+```
